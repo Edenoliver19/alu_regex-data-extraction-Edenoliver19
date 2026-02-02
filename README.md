@@ -1,24 +1,24 @@
-# Data Extractor from Text Files
+# Data Extraction & Secure Validation
 
-## Overview
-`main.py` reads a text file (`input.txt`) and extracts:
-
-- Emails (masked for privacy)
-- URLs (ignores `javascript:` links)
-- Phone numbers (local & international formats)
-- Currency amounts (e.g., `$1,234.56`)
-- Credit cards (masked, last 4 digits visible)
-- Timestamps (24h & AM/PM)
-- HTML tags (all `<script>` tags removed)
-- Hashtags (long ones truncated for readability)
-
-The extracted data is printed as **formatted JSON**.
+This Python project extracts structured data from messy, real-world text using **Regular Expressions (Regex)**.  
+It validates input for accuracy and security, masks sensitive information, and produces structured JSON output.
 
 ---
 
-## Usage
-1. Place your input text in a file called `input.txt` in the same folder as `main.py`.  
-2. Run the program:
+## Features
 
+Extracts Emails, URLs, Phone Numbers, Currency Amounts, Credit Cards, Timestamps, HTML Tags, and Hashtags
+
+Handles malformed and malicious input safely
+
+Masks sensitive information such as emails and credit card numbers
+
+Outputs data in a structured JSON format
+
+
+## How to Run
+
+1. Place your input text in a file called `input.txt` in the same folder as `main.py`.
+2. Run the program:
 ```bash
 python3 main.py
